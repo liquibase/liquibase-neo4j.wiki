@@ -11,4 +11,5 @@
 1. save the release
 1. wait for CI (a job `Release Extension to Sonatype` should appear and pass)
 1. set next development version with `mvn versions:set` and open a new PR with that change
+1. announce release to https://community.neo4j.com/t5/releases/liquibase-for-neo4j-releases/td-p/48843
 
