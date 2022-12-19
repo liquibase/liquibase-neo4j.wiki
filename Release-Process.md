@@ -1,16 +1,17 @@
 # Release Process steps
 
-1. Flag the PR to `Extension Release Candidate 🚀` (mostly for documentation purposes)
-1. Set the version to the release version with `mvn versions:set` and push the resulting commit to the PR
+1. flag the PR to `Extension Release Candidate 🚀` (mostly for documentation purposes)
+1. set the version to the release version with `mvn versions:set` and push the resulting commit to the PR
    1. if this is a Liquibase core dependency bump, align the version to the new version of Liquibase core
    1. else, just remove the `-SNAPSHOT` suffix
-1. Set the version in `mkdocs.yml`
+1. set the version in `mkdocs.yml`
 1. once the PR build is ✅ , merge the PR
 1. wait for the merged commit's CI to pass on `main`
 1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
 1. select the tag dropdown and create a new tag (the name must start with `liquibase-neo4j-`)
 1. save the release
 1. wait for CI (a job `Release Extension to Sonatype` should appear and pass)
+1. ping Liquibase folks so that the release is closed in Sonatype staging
 1. set next development version with `mvn versions:set` and open a new PR with that change
 1. announce release to https://community.neo4j.com/t5/releases/liquibase-for-neo4j-releases/td-p/48843
 
