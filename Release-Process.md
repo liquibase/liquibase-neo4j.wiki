@@ -1,6 +1,6 @@
 # Release Process steps
 
-1. flag the PR to `Extension Release Candidate 🚀` (mostly for documentation purposes)
+1. flag the PR to `Extension Release Candidate 🚀` (only for documentation purposes)
 1. set the version to the release version with `mvn versions:set` and push the resulting commit to the PR
    1. if this is a Liquibase core dependency bump, align the version to the new version of Liquibase core
    1. else, just remove the `-SNAPSHOT` suffix
