@@ -9,6 +9,7 @@
 1. wait for the merged commit's CI to pass on `main`
 1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
 1. select the tag dropdown and create a new tag (the name must start with `liquibase-neo4j-`)
+1. build and upload the full JAR (`mvn clean package -DskipTests`)
 1. save the release
 1. wait for CI (a job `Release Extension to Sonatype` should appear and pass)
 1. ping Liquibase folks so that the release is closed in Sonatype staging
