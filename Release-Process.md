@@ -2,8 +2,8 @@
 
 1. flag the PR to `Extension Release Candidate 🚀` (only for documentation purposes)
 1. set the version to the release version with `mvn versions:set` and push the resulting commit to the PR
-   1. if this is a Liquibase core dependency bump, align the version to the new version of Liquibase core
-   1. else, just remove the `-SNAPSHOT` suffix
+   1. if this is a Liquibase core dependency bump, align the version to the new version of Liquibase core, keep the `-SNAPSHOT` prefix
+   1. else, just keep the snapshot version as is
 1. set the version in `mkdocs.yml`
 1. once the PR build is ✅ , merge the PR
 1. wait for the merged commit's CI to pass on `main`
