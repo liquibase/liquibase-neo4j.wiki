@@ -13,7 +13,7 @@
 1. publish the release
 1. wait for CI (a job `Release Extension to Sonatype` should appear and pass)
 1. ping Liquibase folks so that the release is closed in Sonatype staging
-1. set next development version with `mvn versions:set` and open a new PR with that change
+1. (not needed anymore?) set next development version with `mvn versions:set` and open a new PR with that change
 1. (once the release is published) open PR against https://github.com/neo4j/jbang-catalog/blob/main/liquibase_neo4j.java
 1. (once the release is published) announce release to https://community.neo4j.com/t5/releases/liquibase-for-neo4j-releases/td-p/48843
 
