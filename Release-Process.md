@@ -8,7 +8,7 @@
 1. once the PR build is ✅ , merge the PR
 1. wait for the merged commit's CI to pass on `main`
 1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
-1. select the tag dropdown and create a new tag (the name must start with `liquibase-neo4j-`)
+1. select the tag dropdown and create a new tag (the name must start with `v`)
 1. build and upload the full JAR (`mvn clean package -DskipTests`)
 1. publish the release
 1. wait for CI (a job `Release Extension to Sonatype` should appear and pass)
