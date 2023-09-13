@@ -7,11 +7,11 @@
 1. set the version in `mkdocs.yml`
 1. once the PR build is ✅ , merge the PR
 1. wait for the merged commit's CI to pass on `main`
-    1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
-    1. select the tag dropdown and create a new tag (the name must start with `v`)
-    1. the title must be `liquibase-neo4j-{version}` (e.g. `liquibase-neo4j-4.23.2`)
-    1. publish the release
-    1. check out the new tag locally, build  (`mvn clean package -DskipTests`) and upload the full JAR to the release assets
+     1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
+     1. select the tag dropdown and create a new tag (the name must start with `v`)
+     1. the title must be `liquibase-neo4j-{version}` (e.g. `liquibase-neo4j-4.23.2`)
+     1. publish the release
+     1. check out the new tag locally, build  (`mvn clean package -DskipTests`) and upload the full JAR to the release assets
 1. wait for CI (a job `Release Extension to Sonatype` should appear and pass)
 1. ping Liquibase folks so that the release is closed in Sonatype staging
 1. (not needed anymore?) set next development version with `mvn versions:set` and open a new PR with that change
