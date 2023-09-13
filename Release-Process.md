@@ -14,7 +14,6 @@
      1. check out the new tag locally, remove the SNAPSHOT prefix from the version (don't commit it!), build  (`mvn clean package -DskipTests`) and upload the full JAR to the release assets
 1. wait for CI (a job `Release Extension to Sonatype` should appear and pass)
 1. ping Liquibase folks so that the release is closed in Sonatype staging
-1. (not needed anymore?) set next development version with `mvn versions:set` and open a new PR with that change
 1. (once the release is published) open PR against https://github.com/neo4j/jbang-catalog/blob/main/liquibase_neo4j.java
 1. (once the release is published) announce release to https://community.neo4j.com/t5/releases/liquibase-for-neo4j-releases/td-p/48843
 
