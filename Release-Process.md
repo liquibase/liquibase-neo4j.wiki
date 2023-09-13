@@ -7,7 +7,7 @@
 1. set the version in `mkdocs.yml`
 1. once the PR build is ✅ , merge the PR
 1. wait for the merged commit's CI to pass on `main`
-     1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
+1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
      1. select the tag dropdown and create a new tag (the name must start with `v`)
      1. the title must be `liquibase-neo4j-{version}` (e.g. `liquibase-neo4j-4.23.2`)
      1. publish the release
