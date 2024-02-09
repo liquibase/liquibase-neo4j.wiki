@@ -4,7 +4,7 @@
 1. set the version to the release version with `mvn versions:set` and push the resulting commit to the PR
    1. if this is a Liquibase core dependency bump, align the extension version to the new version of Liquibase core, keep the `-SNAPSHOT` prefix
    1. else, just keep the snapshot version as is
-1. set the version(s) in `mkdocs.yml`
+1. set the version(s) in `mkdocs.yml` (without the SNAPSHOT prefix)
 1. once the PR build is ✅ , merge the PR
 1. wait for the merged commit's CI to pass on `main`
 1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
