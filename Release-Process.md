@@ -11,7 +11,7 @@
      1. the title must be `liquibase-neo4j-{version}` (e.g. `liquibase-neo4j-4.23.2`)
      1. go to your local clone, pull the latest changes in `main`, remove the SNAPSHOT prefix from the version (don't commit it!), build  (`mvn clean package -DskipTests`) and upload the full JAR to the release assets
      1. publish the release
-1. wait for CI (a couple of jobs named `Create Release` should appear and pass)
+1. wait for CI (a job named `Release Extension to Sonatype` should appear and pass)
 1. ping Liquibase folks so that the release is closed in Sonatype staging
 1. (once the release is published) open PR against https://github.com/neo4j/jbang-catalog/blob/main/liquibase_neo4j.java
 1. (once the release is published) announce release to https://community.neo4j.com/t5/releases/liquibase-for-neo4j-releases/td-p/48843 & Neo4j Discord
