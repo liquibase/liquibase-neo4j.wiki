@@ -9,7 +9,7 @@
 1. edit the [draft release](https://github.com/liquibase/liquibase-neo4j/releases)
      1. select the tag dropdown and create a new tag (**the name must start with `v`**, e.g. `v4.23.2`)
      1. the title must be `liquibase-neo4j-{version}` (e.g. `liquibase-neo4j-4.23.2`)
-     1. go to your local clone, pull the latest changes in `main`, remove the SNAPSHOT prefix from the version (don't commit it!), build  (`mvn clean package -DskipTests`) and upload the full JAR to the release assets
+     1. if the `liquibase-neo4j-*-full.jar*` files are not uploaded already, go to your local clone, pull the latest changes in `main`, remove the SNAPSHOT prefix from the version (don't commit it!), build  (`mvn clean package -DskipTests`) and upload the full JAR to the release assets
      1. publish the release
 1. wait for CI (a job named `Release Extension to Sonatype` should appear and pass)
 1. ping Liquibase folks so that the release is closed in Sonatype staging
